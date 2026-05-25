@@ -1,3 +1,6 @@
+<img width="908" height="811" alt="image" src="https://github.com/user-attachments/assets/46fcc8db-cdf8-4e9d-98d2-6d8fc54336f3" />
+
+
 # UPI Offline Mesh
 
 A Spring Boot project that simulates offline UPI payments using a decentralized mesh network.  
