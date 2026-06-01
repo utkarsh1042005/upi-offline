@@ -1,5 +1,4 @@
-<img width="908" height="811" alt="image" src="https://github.com/user-attachments/assets/46fcc8db-cdf8-4e9d-98d2-6d8fc54336f3" />
-
+Live Link On AWS: http://13.60.255.164:8080/
 
 # UPI Offline Mesh
 
